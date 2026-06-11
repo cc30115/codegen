@@ -13,7 +13,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: "1",
     tag: "產品更新",
-    title: "全新發佈：CodeGenApps 核心引擎大升級，開發速度再突破",
+    title: "全新發佈：codegenapp 核心引擎大升級，開發速度再突破",
     summary: "我們非常興奮地宣布全新的核心引擎更新，這將帶來顯著的效能提升與更自動化的流程體驗。無論是複雜的關聯資料庫或是進階身分驗證，現在都能用更少的時間完成。",
     date: "2026-05-10",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&h=800&fit=crop&q=80",
@@ -41,7 +41,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: "4",
     tag: "活動",
-    title: "CodeGenApps Taiwan 2026 開發者大會回顧",
+    title: "codegenapp Taiwan 2026 開發者大會回顧",
     summary: "精彩的議程重點整理，影片與簡報資源下載，錯過現場的開發者別錯過這篇回顧。",
     date: "2026-04-28",
     image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop&q=80",

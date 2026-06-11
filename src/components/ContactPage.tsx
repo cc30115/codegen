@@ -287,8 +287,8 @@ export default function ContactPage() {
                 
                 <div className="flex flex-col gap-2">
                   <span className="text-[#a8a8a8] text-[14px] uppercase tracking-wider font-semibold">Email</span>
-                  <a href="mailto:service@codegenapps.com" data-dither="btn" className="text-[18px] text-white hover:text-[#0f62fe] transition-colors inline-block w-fit">
-                    service@codegenapps.com
+                  <a href="mailto:service@codegenapp.com" data-dither="btn" className="text-[18px] text-white hover:text-[#0f62fe] transition-colors inline-block w-fit">
+                    service@codegenapp.com
                   </a>
                 </div>
                 

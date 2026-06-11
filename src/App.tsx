@@ -514,7 +514,7 @@ export default function App() {
           {/* Logo */}
           <div className="flex items-center gap-2 cursor-pointer font-bold tracking-tight" onClick={() => setCurrentPage('home')}>
             <div className="w-5 h-5 bg-[#0f62fe]"></div>
-            <span className="text-[18px] text-[#161616]">CodeGenApps</span>
+            <span className="text-[18px] text-[#161616]">codegenapp</span>
           </div>
 
           {/* Nav Links */}
@@ -1105,7 +1105,7 @@ export default function App() {
           <div className="max-w-[1584px] w-full px-4 md:px-8 flex flex-col">
              {/* Top section */}
            <div className="flex flex-col md:flex-row justify-between items-start md:items-center w-full mb-[64px]">
-             <div className="font-plex text-[24px] font-semibold text-white mb-6 md:mb-0 tracking-wide">CodeGenApps</div>
+             <div className="font-plex text-[24px] font-semibold text-white mb-6 md:mb-0 tracking-wide">codegenapp</div>
              <div className="flex flex-col sm:flex-row items-center gap-4">
                <span className="text-white text-[16px]">Ready to get started?</span>
                <button data-dither="btn" className="bg-white text-[#161616] text-[14px] font-semibold px-6 py-3 hover:bg-[#e0e0e0] transition-colors whitespace-nowrap">Get started</button>
@@ -1168,7 +1168,7 @@ export default function App() {
            </div>
            
            <div className="flex flex-col sm:flex-row justify-between text-[#878d96] text-[12px] pt-4 items-center sm:items-start gap-2">
-             <p>© 2026 CodeGenApps. All rights reserved.</p>
+             <p>© 2026 codegenapp. All rights reserved.</p>
              <p>PATENTED. 第 I795009 號</p>
            </div>
         </div>

@@ -59,7 +59,7 @@ export default function BlogPage() {
                          </p>
                          
                          <div className="mt-auto flex justify-between items-end pt-4">
-                           <span className="text-[12px] text-[#8d8d8d] uppercase font-medium tracking-widest transition-colors mb-2">BY CODEGENAPPS</span>
+                           <span className="text-[12px] text-[#8d8d8d] uppercase font-medium tracking-widest transition-colors mb-2">BY CODEGENAPP</span>
                          </div>
                       </div>
                     </div>
@@ -82,7 +82,7 @@ export default function BlogPage() {
                           <div className="flex flex-col ml-4 flex-1 justify-center">
                             <span className="text-[11px] font-semibold tracking-widest uppercase mb-2 text-[#0f62fe]">{post.tag}</span>
                             <h4 className="text-[15px] sm:text-[16px] font-medium text-[#161616] leading-snug group-hover:text-[#0f62fe] transition-colors mb-2 line-clamp-3">{post.title}</h4>
-                            <span className="text-[11px] text-[#8d8d8d] uppercase tracking-wider mt-auto line-clamp-1">BY CODEGENAPPS</span>
+                            <span className="text-[11px] text-[#8d8d8d] uppercase tracking-wider mt-auto line-clamp-1">BY CODEGENAPP</span>
                           </div>
                        </div>
                     ))}
